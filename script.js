@@ -1,10 +1,4 @@
-/* =====================================================================
-   PAINEL DE SISTEMAS — script.js
-   Cada estação usa: estrutura de decisão (if/else e switch),
-   comando de repetição (for/while) e funções.
-   ===================================================================== */
 
-/* ---------------------- helpers gerais (funções) ---------------------- */
 
 function formatBRL(valor) {
   if (isNaN(valor)) return "R$ 0,00";
